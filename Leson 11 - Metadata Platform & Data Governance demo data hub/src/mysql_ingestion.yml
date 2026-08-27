@@ -1,0 +1,34 @@
+source:
+  type: "mysql"
+  config:
+    host_port: "localhost:3306"
+    username: "datahub"
+    password: "datahub"
+    database: "datahub"
+
+    # Schema and table patterns
+    schema_pattern:
+      allow:
+        - "datahub"
+
+    table_pattern:
+      allow:
+        - ".*"  # Include all tables
+
+    # Platform instance for grouping
+    platform_instance: "datahub-mysql"
+
+    # Environment
+    env: "PROD"
+
+    # Include table and column profiling
+    profiling:
+      enabled: true
+
+    # Include table lineage
+    include_table_lineage: true
+
+sink:
+  type: "datahub-rest"
+  config:
+    server: "http://localhost:8080"

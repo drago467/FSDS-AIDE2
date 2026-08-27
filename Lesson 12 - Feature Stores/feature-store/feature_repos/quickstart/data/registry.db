@@ -1,0 +1,34 @@
+
+A
+!
+__dummy"
+__dummy_idJ
+quickstart
+¨ö…¾ úºŸ¨ö…¾ úºŸ
+?
+
+driver"	driver_idJ
+quickstart
+¨ö…¾ˆü¼Ÿ¨ö…¾ˆü¼Ÿ1"$df8644da-a6d6-4adf-8934-f1a663955d38*¤ø…¾€ôìÑ2è
+±
+driver_hourly_stats
+quickstartdriver"
+	conv_rate"
+acc_rate"(
+avg_daily_trips"Average daily trips*
+teamdriver_performance2€ç„:Ševent_timestamp*createdZdata/driver_stats.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢driver_hourly_stats_source@b
+	driver_id2
+¨ö…¾ø§¾Ÿ²ö…¾˜‡·i
+²¯ «­C°ö…¾:f
+F
+driver_activity_v1
+quickstart$
+driver_hourly_stats
+	conv_rate
+¨ö…¾¸ÚÂŸ¨ö…¾¸ÚÂŸR¾
+»
+,feast.infra.online_stores.sqlite.SqliteTable"Š
+h/Users/geotech/Documents/max/startup/mlops_2/feature-store/feature_repos/quickstart/data/online_store.dbquickstart_driver_hourly_statsb—event_timestamp*createdZdata/driver_stats.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢driver_hourly_stats_sourceª
+quickstartz2
+
+quickstart$fabebb6f-d23a-44ac-ad22-68b21df7fc84

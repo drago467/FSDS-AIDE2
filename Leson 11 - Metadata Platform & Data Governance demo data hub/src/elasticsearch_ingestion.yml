@@ -1,0 +1,22 @@
+source:
+  type: "elasticsearch"
+  config:
+    host: "localhost"
+    port: 9200
+    protocol: "http"
+
+    # Index patterns to include
+    index_pattern:
+      allow:
+        - ".*"  # Include all indices
+
+    # Platform instance for grouping
+    platform_instance: "datahub-elasticsearch"
+
+    # Environment
+    env: "PROD"
+
+sink:
+  type: "datahub-rest"
+  config:
+    server: "http://localhost:8080"
